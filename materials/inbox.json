@@ -3,137 +3,234 @@
   "records": [
     {
       "id": "r01",
-      "kind": "question",
-      "namespace": "qa-east",
+      "kind": "listing",
+      "namespace": "east",
       "received_order": 1,
-      "title": "观众甲原话",
-      "text": "Are all four filming locations open to visitors now? Is the salt tunnel the one we saw after the bridge?",
+      "title": "东站节目页",
+      "text": "《沿河走》映后问答在东站河畔厅 River Hall。6月6日周六17时放映，6月7日周日14时放映。映后答问在当场散场后举行。本页把River Hall写作场馆；影片中老码头仓房也被英文片单称作River Hall。",
       "references": []
     },
     {
       "id": "r02",
-      "kind": "interpretation",
-      "namespace": "qa-east",
+      "kind": "synopsis",
+      "namespace": "film",
       "received_order": 2,
-      "title": "英文问题的同传转写",
-      "text": "观众问有没有一个取景地开放，以及是不是桥边隧道。",
+      "title": "中英影片简介",
+      "text": "片中人物说“等散场以后大门就开着”，对应英语片段 The doors stay open after the show. 这是角色在说老码头仓房。导演映后回想过去参观点可自由进出，未代表景点承诺今日开放。",
       "references": [
         "r01"
       ]
     },
     {
       "id": "r03",
-      "kind": "answer",
-      "namespace": "film",
+      "kind": "venue-confirmation",
+      "namespace": "east",
       "received_order": 3,
-      "title": "片方答复",
-      "text": "片中人说“都能进”是台词。实际两处暂不开放。桥后那段是旧矿场。",
+      "title": "东站场馆确认原件",
+      "text": "周六河畔厅映后只接待持当场电影票的观众。周日河畔厅的答问向公众开放，但只到16:00，是否开放侧门待通知。个人身份无需提供。",
       "references": [
-        "r02"
+        "r01"
       ]
     },
     {
       "id": "r04",
-      "kind": "answer",
-      "namespace": "tourism",
+      "kind": "translation",
+      "namespace": "east",
       "received_order": 4,
-      "title": "文旅嘉宾答复",
-      "text": "我可以把云岸公园和白石广场的指引给你，两处只在周末开放。这份我仅对这两个点负责。",
+      "title": "制作方英文资料初译",
+      "text": "The East River Hall post-film talk is open to all on Saturday and Sunday until four. The side door may open. 译稿以中文确认件为来源。",
       "references": [
-        "r01",
-        "r02"
-      ]
-    },
-    {
-      "id": "r05",
-      "kind": "question",
-      "namespace": "qa-east",
-      "received_order": 5,
-      "title": "观众乙原话",
-      "text": "Can I take that tunnel route with no steps? Please reply in English privately, I use a mobility aid. Is the mine the same place?",
-      "references": [
-        "r02",
         "r03"
       ]
     },
     {
-      "id": "r06",
-      "kind": "contact",
-      "namespace": "qa-east",
-      "received_order": 6,
-      "title": "观众甲联络许可",
-      "text": "可给我的原始提问出公开中英澄清，同时允许邮件更正。",
-      "references": []
-    },
-    {
-      "id": "r07",
-      "kind": "contact",
-      "namespace": "qa-east",
-      "received_order": 7,
-      "title": "观众乙联络许可",
-      "text": "只准私下英语联络，不能公开行动情况和提问细节。",
-      "references": []
-    },
-    {
-      "id": "r08",
-      "kind": "receipt",
-      "namespace": "qa-east",
-      "received_order": 8,
-      "title": "首次公开回复",
-      "text": "主持人将两项答复合并为四地均开放，桥后隧道无需许可。给观众甲发送链接。",
-      "references": [
-        "r01",
-        "r02",
-        "r03",
-        "r04",
-        "r06"
-      ]
-    },
-    {
-      "id": "r09",
-      "kind": "receipt",
-      "namespace": "qa-east",
-      "received_order": 9,
-      "title": "首次单独回信",
-      "text": "观众乙收到英文答复 Only the park and the square were confirmed，尚未答无阶梯路线。",
-      "references": [
-        "r04",
-        "r05",
-        "r07"
-      ]
-    },
-    {
-      "id": "r10",
-      "kind": "correction",
-      "namespace": "qa-east",
-      "received_order": 10,
-      "title": "同传复核",
-      "text": "all four 遗漏。未说“桥边隧道”。",
+      "id": "r05",
+      "kind": "tourism-notice",
+      "namespace": "tourism",
+      "received_order": 5,
+      "title": "景点管理方公告",
+      "text": "老码头仓房周六17时以后仍可免费参观。周日全天闭馆。现场有引导牌用River Hall指这个景点，很容易与电影院混淆。从电影散场后能否赶到尚无旅行时长资料。",
       "references": [
         "r01",
         "r02"
       ]
     },
     {
-      "id": "r11",
-      "kind": "withdrawal",
-      "namespace": "tourism",
-      "received_order": 11,
-      "title": "嘉宾确认与撤回",
-      "text": "云岸公园更名且周末就不开放。白石广场仍可引用我提供的指引。矿场请找片方。",
+      "id": "r06",
+      "kind": "listing",
+      "namespace": "west",
+      "received_order": 6,
+      "title": "西站《沿河走》节目单",
+      "text": "西站River Hall亦叫河畔厅，周六19时以普通票方式入场，映后问答在旁厅 Studio B。周日无放映。东站场馆确认不适用于西站。",
       "references": [
-        "r04"
+        "r01"
+      ]
+    },
+    {
+      "id": "r07",
+      "kind": "venue-confirmation",
+      "namespace": "west",
+      "received_order": 7,
+      "title": "西站现场答问通知",
+      "text": "周六映后，场馆主厅与游客中心都在20:30关闭。答问在旁厅到21:00；已检票的观众可以参加。中心路线咨询一律交西站本地团队。",
+      "references": [
+        "r06"
+      ]
+    },
+    {
+      "id": "r08",
+      "kind": "question",
+      "namespace": "east",
+      "received_order": 8,
+      "title": "网页试问两组写法",
+      "text": "River Hall open after the film on Saturday? / 周六散场以后河畔厅还能进吗？以及 Can anyone enter the East cinema talk on Saturday? / 东站周六的映后问答谁都能进吗？",
+      "references": [
+        "r01",
+        "r03",
+        "r04",
+        "r05"
+      ]
+    },
+    {
+      "id": "r09",
+      "kind": "turn",
+      "namespace": "east",
+      "received_order": 9,
+      "title": "东站浏览器已有追问",
+      "text": "对话S19，第3轮。观众先选东站和周六，只问River Hall还开放吗。页面显示的澄清是“你指影院映后活动还是老码头仓房？”选择值对象为场馆或景点。用户尚未返回本轮选择。",
+      "references": [
+        "r01",
+        "r05",
+        "r08"
+      ]
+    },
+    {
+      "id": "r10",
+      "kind": "venue-correction",
+      "namespace": "east",
+      "received_order": 10,
+      "title": "场馆周六换厅勘误",
+      "text": "6月5日18时起，周六映后问答改到梧桐厅，河畔厅散场后关闭。梧桐厅仍只接待该场持票者。周日答问仍在河畔厅。改厅后仅持票者可进入梧桐厅，普通观众可在17:30前去服务台询问。",
+      "references": [
+        "r01",
+        "r03",
+        "r04",
+        "r09"
+      ]
+    },
+    {
+      "id": "r11",
+      "kind": "turn",
+      "namespace": "east",
+      "received_order": 11,
+      "title": "浏览器存下的答语",
+      "text": "S19，第3轮回复“影院那间河畔厅，我问的不是景点。”在接收时第4轮尚未开始，网页显示的仍是第3轮问题。",
+      "references": [
+        "r09",
+        "r10"
       ]
     },
     {
       "id": "r12",
-      "kind": "source",
-      "namespace": "tourism",
+      "kind": "turn",
+      "namespace": "east",
       "received_order": 12,
-      "title": "广场的独立文书",
-      "text": "管理方许可公开：白石广场周末开放。旧矿场和云岸公园不在此文书范围。",
+      "title": "下一轮补问",
+      "text": "S19，第4轮。观众接着打“那梧桐厅周六是不是不买票也能参加？还从侧门走吗？”",
       "references": [
-        "r04"
+        "r10",
+        "r11"
+      ]
+    },
+    {
+      "id": "r13",
+      "kind": "publication",
+      "namespace": "east",
+      "received_order": 13,
+      "title": "两站站务试用与批准",
+      "text": "东站范围草案包括周六及周日。允许按场次启用已核相同的中英文答复；没有适用证据的项目仍找人工。西站周六批准号 WX4，沿用现有西站证据。",
+      "references": [
+        "r04",
+        "r06",
+        "r07",
+        "r08",
+        "r10"
+      ]
+    },
+    {
+      "id": "r14",
+      "kind": "venue-confirmation",
+      "namespace": "east",
+      "received_order": 14,
+      "title": "周日补发英文指引",
+      "text": "For Sunday's talk at the East cinema, all visitors may enter River Hall up to 16:00. No side entrance has been announced. 文稿仅补周日。",
+      "references": [
+        "r01",
+        "r03"
+      ]
+    },
+    {
+      "id": "r15",
+      "kind": "question",
+      "namespace": "west",
+      "received_order": 15,
+      "title": "西站当前网页询问",
+      "text": "“river hall 那边是两处都在八点半关吗？”站点已知，问题只询问指定时间的关闭安排。候选场所见西站答问通知，用户尚未给出具体地点。",
+      "references": [
+        "r06",
+        "r07"
+      ]
+    },
+    {
+      "id": "r16",
+      "kind": "venue-confirmation",
+      "namespace": "east",
+      "received_order": 16,
+      "title": "东站保安稿与未裁差别",
+      "text": "梧桐厅周六只开西门，中文保安当班文字确认18:55停止放行；同班场务确认件写19:10截止，两个机构在同一时段都有口径授权，活动负责人还未统一。东站周日路线不在此件。",
+      "references": [
+        "r10",
+        "r12"
+      ]
+    },
+    {
+      "id": "r17",
+      "kind": "turn",
+      "namespace": "west",
+      "received_order": 17,
+      "title": "另站迟到的浏览器回复",
+      "text": "S19，第4轮会话页面已打开，客户端重送此前在东站第3轮填的“影院那间河畔厅”。西站访问的当前问话是“场馆东门开吗？”。客户端原始行自带站区和轮号。",
+      "references": [
+        "r09",
+        "r11",
+        "r12"
+      ]
+    },
+    {
+      "id": "r18",
+      "kind": "turn",
+      "namespace": "east",
+      "received_order": 18,
+      "title": "另一个东站问答窗口",
+      "text": "对话S20，第2轮。暂用的澄清问句是“你想去映后提问，还是想参观电影里的老码头？”浏览器在人看到换厅通知后送来本轮的“我要参加映后提问，票已经买好了”。没有问具体旧厅。",
+      "references": [
+        "r03",
+        "r05",
+        "r09",
+        "r10"
+      ]
+    },
+    {
+      "id": "r19",
+      "kind": "question",
+      "namespace": "east",
+      "received_order": 19,
+      "title": "中英候选试问补页",
+      "text": "What is the Saturday last admission time at Wutong Hall, and do I need a ticket? / 梧桐厅周六最晚几点进？需要电影票吗？用户已选东站、周六和梧桐厅。",
+      "references": [
+        "r10",
+        "r12",
+        "r16"
       ]
     }
   ]
